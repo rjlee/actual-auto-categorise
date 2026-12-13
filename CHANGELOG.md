@@ -1,3 +1,10 @@
+## [1.1.2](https://github.com/rjlee/actual-auto-categorise/compare/v1.1.1...v1.1.2) (2026-12-13)
+
+
+### Bug Fixes
+
+* **ci:** bump Node.js to 26.13.0 for semantic-release 26 ([f086186](https://github.com/rjlee/actual-auto-categorise/commit/f086186251629eedb1d594fc90743a6910776bb1))
+
 ## [1.1.1](https://github.com/rjlee/actual-auto-categorise/compare/v1.1.0...v1.1.1) (2026-05-18)
 
 

@@ -12,6 +12,13 @@
 
 * **ci:** bump Node.js to 26.13.0 for semantic-release 26 ([ccb1088](https://github.com/rjlee/actual-auto-categorise/commit/ccb108838c9595db56207c8da3f78f0a64e64585))
 
+## [1.1.2](https://github.com/rjlee/actual-auto-categorise/compare/v1.1.1...v1.1.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* **ci:** bump Node.js to 26.13.0 for semantic-release 26 ([ccb1088](https://github.com/rjlee/actual-auto-categorise/commit/ccb108838c9595db56207c8da3f78f0a64e64585))
+
 ## [1.1.2](https://github.com/rjlee/actual-auto-categorise/compare/v1.1.1...v1.1.2) (2026-12-19)
 
 
